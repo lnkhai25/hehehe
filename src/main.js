@@ -39,7 +39,7 @@ const fontLoader = new FontLoader();
 const texts = [];
 const phrases = [
   "I love you", "Bé iu ơi",
-  "Phạm Bùi Hạnh Ngân❤️", "Ich liebe dich❤️"
+  "Lê Ngọc Ánh❤️", "Ich liebe dich❤️"
 ];
 
 fontLoader.load('/fonts/helvetiker_regular.typeface.json', (font) => {
